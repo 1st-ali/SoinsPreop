@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 31325a061302ded4db808a7e8bef08ef, type: 3}
+  m_Name: Case2_Allergie
+  m_EditorClassIdentifier: SoinsPreop.Runtime::SoinsPreop.PatientCase
+  id: allergie
+  displayName: Karim Alaoui
+  braceletName: Karim Alaoui
+  birthDate: 02/09/1975
+  allergies:
+  - "P\xE9nicilline (\xE9ruption cutan\xE9e)"
+  prescribedAntibiotic: Amoxicilline-acide clavulanique 2 g IV
+  preparationTime: 08:00
+  lastMealTime: "22:00"
+  lastMealHoursAgo: 10
+  consentSigned: 1
+  systolic: 130
+  diastolic: 84
+  pulse: 78
+  temperature: 36.9
+  spo2: 97
+  expectedDecision: 2
+  explanation: "Allergie \xE0 la p\xE9nicilline et antibiotique prescrit de la famille des p\xE9nicillines : il faut arr\xEAter et pr\xE9venir le chirurgien."

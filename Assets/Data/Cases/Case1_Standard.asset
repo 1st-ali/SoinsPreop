@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 31325a061302ded4db808a7e8bef08ef, type: 3}
+  m_Name: Case1_Standard
+  m_EditorClassIdentifier: SoinsPreop.Runtime::SoinsPreop.PatientCase
+  id: standard
+  displayName: Salma Benali
+  braceletName: Salma Benali
+  birthDate: 14/03/1988
+  allergies: []
+  prescribedAntibiotic: "C\xE9fazoline 2 g IV"
+  preparationTime: 08:00
+  lastMealTime: "20:00"
+  lastMealHoursAgo: 12
+  consentSigned: 1
+  systolic: 118
+  diastolic: 76
+  pulse: 72
+  temperature: 36.8
+  spo2: 98
+  expectedDecision: 1
+  explanation: "Aucune allergie, je\xFBne respect\xE9, consentement sign\xE9 : tout est conforme, le patient peut \xEAtre transmis au bloc."

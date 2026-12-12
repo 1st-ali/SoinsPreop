@@ -1,0 +1,7 @@
+* text=auto
+*.cs text diff=csharp
+*.meta text
+*.unity merge=unityyamlmerge eol=lf
+*.asset merge=unityyamlmerge eol=lf
+*.mat merge=unityyamlmerge eol=lf
+*.ttf binary

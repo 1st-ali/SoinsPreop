@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a5379e0ebe0732349bf39466aa097fde, type: 3}
+  m_Name: Procedure
+  m_EditorClassIdentifier: SoinsPreop.Runtime::SoinsPreop.ProcedureDefinition
+  id: preop_signin_v1
+  title: "Pr\xE9paration pr\xE9op\xE9ratoire (Sign In)"
+  steps:
+  - {fileID: 11400000, guid: 8de704619292a6046ab9b75fb97e22e2, type: 2}
+  - {fileID: 11400000, guid: 05c5a6b70022a964fb963555f1b0e2ce, type: 2}
+  - {fileID: 11400000, guid: 63c034c62a1641e4f95ef3fb3d3575fe, type: 2}
+  - {fileID: 11400000, guid: c8ef15b0e1570344588b2200faaf57a4, type: 2}
+  - {fileID: 11400000, guid: ea242cc5575f4744b935b7c1a894f441, type: 2}
+  - {fileID: 11400000, guid: 8eab9a64dc218c843bdcaf18a64ad626, type: 2}
+  - {fileID: 11400000, guid: 23fe8996693ae6646a7523a852e979db, type: 2}
+  - {fileID: 11400000, guid: 3c919436e23d40742b1334558fc5f7b2, type: 2}
+  - {fileID: 11400000, guid: 484240179d3629146a97b83dcb46142d, type: 2}
+  - {fileID: 11400000, guid: 2cf9d84d3c9aeff43b44ff276b18d2f2, type: 2}
+  - {fileID: 11400000, guid: e93c16d69f5513d469935c6d81ebff09, type: 2}
